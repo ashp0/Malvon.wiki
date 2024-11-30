@@ -10,12 +10,11 @@ Welcome! This document will show you how to use Malvon.
 ## Where are the navigation buttons?
 We decided not to add traditional back/forward buttons and instead resorted to gestures. 
 
+<img width="311" alt="GestureView" src="https://github.com/user-attachments/assets/49254997-29ca-4520-aea1-5249e4d1a551">
+
 - `Swipe Up` = Refresh
 - `Swipe Left` = Back
 - `Swipe Right` = Forward
-
-<img width="311" alt="GestureView" src="https://github.com/user-attachments/assets/49254997-29ca-4520-aea1-5249e4d1a551">
-
 
 Or.. you could resort to traditional keyboard shortcuts
 * Refresh: `CMD-r`
