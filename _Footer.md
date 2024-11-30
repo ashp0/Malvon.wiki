@@ -1,0 +1,1 @@
+Copyright © 2022-2024 Ashwin Paudel, Aayam(X). All Rights Reserved.
