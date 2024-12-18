@@ -24,13 +24,20 @@ Or.. you could resort to traditional keyboard shortcuts
 
 ## Tab Groups and Profiles
 * As of right now, the tab groups and profiles features are very limited and have not been implemented completely. 
-
-<img width="373" alt="TabGroupsSchool" src="https://github.com/user-attachments/assets/06ff5a9e-4cdf-43c2-97e4-093c5db77c58">
-<img width="365" alt="TabGroupsDefault" src="https://github.com/user-attachments/assets/0b88752e-5b8d-4843-b24a-5a538891a11f">
-
 * You are given 2 profiles (as of right now) – Default and School
-* You may create tab groups and double click to rename them
 * You have the ability to switch between tab groups/profiles.
+
+
+<img width="552" alt="Screenshot 2024-12-18 at 8 45 00 AM" src="https://github.com/user-attachments/assets/d0d87946-7888-42b4-b404-d45a8d20a3e2" />
+
+***
+
+<img width="390" alt="Screenshot 2024-12-18 at 8 45 21 AM" src="https://github.com/user-attachments/assets/133322b9-b3fe-4b64-804e-cec86e4eaeda" />
+
+***
+
+
+
 
 ## Other
 * Simply open `Settings->Desktop` and set `Malvon` as the default web browser.
